@@ -1,24 +1,16 @@
 # 👋 Hi, I’m Rae.  
-Or Kam Siew Hui, if you know me by my full name 😉.
-
-🎓 Engineering student juggling school, side quests, and hobbies。
-
-🎯 Now: IC design | Machine Learning | Side Projects | 30-day posting challenge 
-
-🧪 Following curiosity — wherever it leads.  
-
-🎨 Challenging my **creativity**, ideas, and sense of humor。
+Or Kam Siew Hui, if you know me by my full name 😉. I am an Electrical engineer that loves to explore and build stuff.
 
 ---
 
 ## 🔗 Connect with Me
 
 Come Say Hi!
-- 📷 [Instagram](https://www.instagram.com/_raeground_/)  
-- ▶️ [YouTube](https://www.youtube.com/@raekam-ksh)
-- 📷 [Threads](https://www.threads.com/@_raeground_)
-- 🐱 [My Code Projects](https://github.com/kamsiewhui)
-- Email: raekam2022@gmail.com
+- [Linkedin](https://www.linkedin.com/in/kam-siew-hui/)
+- [Instagram](https://www.instagram.com/_raeground_/)  
+- [YouTube](https://www.youtube.com/@raekam-ksh)
+- [My Code Projects](https://github.com/kamsiewhui)
+- Email: kamsiewhui18@gmail.com
 
 ---
 
