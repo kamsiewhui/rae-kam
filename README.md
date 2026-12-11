@@ -22,7 +22,7 @@ Come Say Hi!
 
 ---
 
-## 💻 30-Day Posting Challenge
+## 💻 30-Day Challenge
 
 I’m challenging myself to share something every day on social media. A day in my life, projects I’m building, random thoughts, or a book I’m reading...
 
