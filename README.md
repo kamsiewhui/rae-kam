@@ -14,15 +14,5 @@ Come Say Hi!
 
 ---
 
-## 💻 30-Day Challenge
-
-I’m challenging myself to share something every day on social media. A day in my life, projects I’m building, random thoughts, or a book I’m reading...
-
-Just about showing up, staying curious, and making sense of life.
-
-Follow and join the journey! 
-
----
-
 ## 🌱 What’s Next?
 Wherever curiosity leads.  
